@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PMI Charleston//Calendaring MVP//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PMI Charleston Member Calendar
+X-WR-TIMEZONE:America/New_York
+NAME:PMI Charleston Member Calendar
+BEGIN:VEVENT
+UID:sp-list-item-1@pmi-charleston.org
+DTSTAMP:20260629T012827Z
+SUMMARY:Board Elections Information Session & Happy Hour
+DTSTART:20260625T213000Z
+DTEND:20260625T233000Z
+LOCATION:Holy City Brewing\, 1021 Aragon Ave\, Charleston\, SC\, 29405
+DESCRIPTION:Type: Event\nAudience: Member\nLocation: Holy City Brewing\, 10
+ 21 Aragon Ave\, Charleston\, SC\, 29405
+END:VEVENT
+BEGIN:VEVENT
+UID:sp-list-item-2@pmi-charleston.org
+DTSTAMP:20260629T012827Z
+SUMMARY:July Member Meeting: From Task Manager to Trusted Advisor: How Proj
+ ect Managers Thrive in the Age of AI
+DTSTART:20260716T160000Z
+DTEND:20260716T170000Z
+LOCATION:Virtual
+DESCRIPTION:Type: Event\nAudience: Member\nLocation: Virtual
+END:VEVENT
+BEGIN:VEVENT
+UID:sp-list-item-3@pmi-charleston.org
+DTSTAMP:20260629T012827Z
+SUMMARY:PMI Charleston Networking Happy Hour - DIG in the Park
+DTSTART:20260731T220000Z
+DTEND:20260801T000000Z
+LOCATION:DIG In The Park\, 1049 E Montague Ave\, North Charleston\, SC\, 29
+ 405
+DESCRIPTION:Type: Event\nAudience: Member\nLocation: DIG In The Park\, 1049
+  E Montague Ave\, North Charleston\, SC\, 29405
+END:VEVENT
+END:VCALENDAR
